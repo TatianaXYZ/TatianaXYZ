@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+I'm a chemist who is just studying Data Science now 😄
 <!--
 **TatianaXYZ/TatianaXYZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
